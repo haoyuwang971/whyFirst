@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "type": "inputNode",
+      "content": {
+        "schema": ""
+      },
+      "id": "43761904-da97-4a92-b05f-c841b7920ea4",
+      "name": "request",
+      "position": {
+        "x": 55,
+        "y": 105
+      }
+    },
+    {
+      "type": "outputNode",
+      "content": {
+        "schema": ""
+      },
+      "id": "a866cae5-30f6-4cf2-a39c-1a577e3706db",
+      "name": "response",
+      "position": {
+        "x": 325,
+        "y": 95
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "c1d368d8-f58c-4896-bca6-8715f81974e8",
+      "sourceId": "43761904-da97-4a92-b05f-c841b7920ea4",
+      "type": "edge",
+      "targetId": "a866cae5-30f6-4cf2-a39c-1a577e3706db"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule1",
+      "description": "This is the first rule.",
+      "condition": "if x > 10",
+      "action": "print('x is greater than 10')"
+    },
+    {
+      "id": "rule2",
+      "description": "This is the second rule.",
+      "condition": "if y < 5",
+      "action": "print('y is less than 5')"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+C++ JSON 解析器使用说明
+
+已创建的文件：
+1. main.cpp - 完整的C++ JSON解析器
+2. test.json - GoRules生成的JSON文件
+3. README.md - 详细说明文档
+
+程序功能：
+- 读取并解析 test.json 文件
+- 显示节点、边、规则的结构化信息
+- 纯C++实现，无外部依赖
+
+编译方法：
+
+方法1: 使用 g++ (MinGW)
+g++ -std=c++11 main.cpp -o main.exe
+main.exe
+
+方法2: 使用 cl (Visual Studio)
+cl /EHsc main.cpp /Fe:main.exe
+main.exe
+
+方法3: 使用在线编译器
+1. 访问 https://replit.com
+2. 创建C++项目
+3. 上传 main.cpp 和 test.json
+4. 编译运行
+
+预期输出：
+=== GoRules JSON 结构分析 ===
+
+节点 (输入/输出):
+  总数: 2 个节点
+  1. inputNode: request (ID: 43761904-da97-4a92-b05f-c841b7920ea4)
+  2. outputNode: response (ID: a866cae5-30f6-4cf2-a39c-1a577e3706db)
+
+连接边:
+  总数: 1 条边
+  1. 从 43761904-da97-4a92-b05f-c841b7920ea4 到 a866cae5-30f6-4cf2-a39c-1a577e3706db (边ID: c1d368d8-f58c-4896-bca6-8715f81974e8)
+
+规则定义:
+  总数: 2 条规则
+  1. rule1:
+      描述: This is the first rule.
+      条件: if x > 10
+      动作: print('x is greater than 10')
+
+  2. rule2:
+      描述: This is the second rule.
+      条件: if y < 5
+      动作: print('y is less than 5')
+
+代码特点：
+1. 完整的JSON解析器实现
+2. 支持所有JSON数据类型
+3. 完善的错误处理
+4. 模块化设计，易于扩展
